@@ -3,7 +3,7 @@
 
 package:
   name: r-dinamic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 557b2280cf13be68314a718ccaf0a50d02838fef514a882de495fc7de5778807
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
